@@ -1,0 +1,36 @@
+# Build artifacts
+/target/
+/dist/
+*.o
+*.a
+
+# Node.js
+node_modules/
+package-lock.json
+yarn.lock
+dist/
+.yarn/cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Solana & Anchor
+.anchor/
+.solana/
+.env
+.env.local
+.env.*.local
+
+# OS files
+Thumbs.db
+
+# Credentials & Secrets
+id.json
+wallet.json
+*.pem
+.config/solana/
